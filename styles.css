@@ -1,0 +1,230 @@
+/* Variables de colores */
+:root {
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-yellow: #fdd200;
+    --color-orange: #ff8100;
+    --color-gray-light: #f8f9fa;
+    --color-gray-medium: #6c757d;
+}
+
+/* Reset y estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-black);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--color-black);
+    padding: 1.5rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.brand-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-white);
+    letter-spacing: 1px;
+}
+
+/* Contenido principal */
+.main-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+}
+
+/* Header de la página */
+.header-section {
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+    border-bottom: 3px solid var(--color-yellow);
+}
+
+.main-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--color-black);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--color-gray-medium);
+    margin-bottom: 0;
+}
+
+/* Tarjeta de contenido */
+.content-card {
+    background-color: var(--color-white);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+/* Secciones de política */
+.policy-section {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.policy-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Títulos de sección */
+.section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-black);
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    border-left: 4px solid var(--color-orange);
+}
+
+.subsection-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-black);
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Contenido de sección */
+.section-content {
+    padding-left: 1rem;
+}
+
+.section-content p {
+    margin-bottom: 1rem;
+    color: var(--color-black);
+}
+
+.section-content ul {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+}
+
+.section-content li {
+    margin-bottom: 0.5rem;
+    color: var(--color-black);
+}
+
+/* Código inline */
+code {
+    background-color: var(--color-gray-light);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    color: var(--color-black);
+    border: 1px solid #e0e0e0;
+}
+
+/* Enlaces */
+a {
+    color: var(--color-orange);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-yellow);
+    text-decoration: underline;
+}
+
+/* Caja de alerta */
+.alert-box {
+    background-color: #fffbf0;
+    border-left: 4px solid var(--color-yellow);
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 4px;
+}
+
+.alert-box .subsection-title {
+    margin-top: 0;
+    color: var(--color-black);
+}
+
+.alert-box ul {
+    margin-bottom: 0;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+.footer p {
+    margin-bottom: 0.5rem;
+}
+
+.footer a {
+    color: var(--color-yellow);
+}
+
+.footer a:hover {
+    color: var(--color-orange);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+    
+    .content-card {
+        padding: 1.5rem;
+    }
+    
+    .main-content {
+        padding: 2rem 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .brand-name {
+        font-size: 1.5rem;
+    }
+    
+    .main-title {
+        font-size: 1.7rem;
+    }
+    
+    .section-title {
+        font-size: 1.2rem;
+    }
+    
+    .content-card {
+        padding: 1rem;
+    }
+    
+    .section-content {
+        padding-left: 0.5rem;
+    }
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Permissions Integration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="https://www.bigstudio.cl/" target="_blank">
+                <span class="brand-name">Big Studio</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container main-content">
+        <div class="header-section text-center">
+            <h1 class="main-title">Política de Privacidad</h1>
+            <p class="subtitle">Permissions Integration</p>
+        </div>
+
+        <div class="content-card">
+            <section class="policy-section">
+                <h2 class="section-title">1. INTRODUCCIÓN</h2>
+                <div class="section-content">
+                    <p><strong>Nombre de la app:</strong> Permissions Integration</p>
+                    <p><strong>Propósito:</strong> Conectar Shopify con sistema de facturación chileno (Lioren)</p>
+                    <p><strong>Fecha de última actualización:</strong> Febrero 2026</p>
+                    <p><strong>Contacto:</strong> <a href="mailto:ricardoavillarroelgonzalez@gmail.com">ricardoavillarroelgonzalez@gmail.com</a></p>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">2. QUÉ DATOS RECOPILAMOS</h2>
+                <div class="section-content">
+                    <h3 class="subsection-title">De la tienda Shopify:</h3>
+                    <ul>
+                        <li>Información de productos (nombre, SKU, precio, inventario)</li>
+                        <li>Información de pedidos (número, fecha, total, items)</li>
+                        <li>Información de clientes (nombre, email, dirección de envío/facturación)</li>
+                        <li>Información de la tienda (nombre, dominio, ubicación)</li>
+                        <li>Información de reembolsos y cancelaciones</li>
+                    </ul>
+                    
+                    <h3 class="subsection-title">Datos específicos por scope:</h3>
+                    <ul>
+                        <li><code>read_products/write_products:</code> Catálogo de productos</li>
+                        <li><code>read_inventory/write_inventory:</code> Niveles de stock</li>
+                        <li><code>read_orders/write_orders:</code> Pedidos y su estado</li>
+                        <li><code>read_customers:</code> Datos de clientes para facturación</li>
+                        <li><code>read_refunds:</code> Información de reembolsos para notas de crédito</li>
+                        <li><code>read_locations:</code> Ubicaciones de inventario</li>
+                        <li><code>read_shop:</code> Información básica de la tienda</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">3. CÓMO USAMOS LOS DATOS</h2>
+                <div class="section-content">
+                    <h3 class="subsection-title">Sincronización de productos:</h3>
+                    <ul>
+                        <li>Mantener catálogo actualizado entre Shopify y Lioren</li>
+                        <li>Actualizar precios y stock en tiempo real</li>
+                    </ul>
+                    
+                    <h3 class="subsection-title">Emisión de documentos tributarios:</h3>
+                    <ul>
+                        <li>Generar facturas y boletas electrónicas según normativa chilena (SII)</li>
+                        <li>Enviar documentos tributarios al email del cliente</li>
+                        <li>Cumplir con obligaciones fiscales del comerciante</li>
+                    </ul>
+                    
+                    <h3 class="subsection-title">Gestión de pedidos:</h3>
+                    <ul>
+                        <li>Procesar pedidos automáticamente</li>
+                        <li>Emitir notas de crédito por cancelaciones/reembolsos</li>
+                    </ul>
+                    
+                    <h3 class="subsection-title">Webhooks:</h3>
+                    <ul>
+                        <li>Recibir notificaciones en tiempo real de cambios en productos, pedidos e inventario</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">4. CON QUIÉN COMPARTIMOS LOS DATOS</h2>
+                <div class="section-content">
+                    <h3 class="subsection-title">Lioren (www.lioren.cl):</h3>
+                    <ul>
+                        <li>Proveedor de facturación electrónica chileno</li>
+                        <li>Necesario para emitir documentos tributarios</li>
+                        <li>Datos compartidos: nombre, email, dirección, RUT, detalles de pedido</li>
+                    </ul>
+                    
+                    <h3 class="subsection-title">SII (Servicio de Impuestos Internos de Chile):</h3>
+                    <ul>
+                        <li>Autoridad tributaria chilena</li>
+                        <li>Recibe documentos electrónicos según normativa</li>
+                    </ul>
+                    
+                    <div class="alert-box">
+                        <h3 class="subsection-title">NO compartimos datos con:</h3>
+                        <ul>
+                            <li>Empresas de marketing</li>
+                            <li>Redes sociales</li>
+                            <li>Terceros no relacionados con facturación</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">5. SEGURIDAD DE LOS DATOS</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Conexión HTTPS/TLS encriptada</li>
+                        <li>Tokens de acceso encriptados (AES-256)</li>
+                        <li>Acceso restringido por roles</li>
+                        <li>Servidor en datacenter certificado</li>
+                        <li>Logs de actividad para auditoría</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">6. RETENCIÓN DE DATOS</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Los datos se mantienen mientras la integración esté activa</li>
+                        <li>Al desinstalar la app, los datos pueden ser eliminados bajo solicitud</li>
+                        <li>Documentos tributarios se conservan según normativa chilena (6 años)</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">7. DERECHOS DEL USUARIO</h2>
+                <div class="section-content">
+                    <p><strong>Tienes derecho a:</strong></p>
+                    <ul>
+                        <li>Acceder a tus datos almacenados</li>
+                        <li>Solicitar corrección de datos incorrectos</li>
+                        <li>Solicitar eliminación de datos (excepto documentos tributarios obligatorios)</li>
+                        <li>Revocar acceso desinstalando la app</li>
+                        <li>Exportar tus datos</li>
+                    </ul>
+                    <p><strong>Para ejercer tus derechos:</strong> <a href="mailto:ricardoavillarroelgonzalez@gmail.com">ricardoavillarroelgonzalez@gmail.com</a></p>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">8. WEBHOOKS Y NOTIFICACIONES</h2>
+                <div class="section-content">
+                    <p><strong>La app crea webhooks para:</strong></p>
+                    <ul>
+                        <li><code>products/create, products/update:</code> Sincronizar catálogo</li>
+                        <li><code>inventory_levels/update:</code> Actualizar stock</li>
+                        <li><code>orders/create, orders/cancelled:</code> Procesar pedidos</li>
+                        <li><code>refunds/create:</code> Emitir notas de crédito</li>
+                    </ul>
+                    <p>Los webhooks solo envían datos a nuestro servidor, no a terceros.</p>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">9. CUMPLIMIENTO NORMATIVO</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Cumplimos con normativa chilena de protección de datos</li>
+                        <li>Cumplimos con requisitos del SII para facturación electrónica</li>
+                        <li>Cumplimos con políticas de Shopify para apps</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">10. CAMBIOS A ESTA POLÍTICA</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Notificaremos cambios importantes por email</li>
+                        <li>Fecha de última actualización al inicio del documento</li>
+                        <li>Uso continuado implica aceptación de cambios</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">11. CONTACTO</h2>
+                <div class="section-content">
+                    <p><strong>Para preguntas sobre privacidad:</strong></p>
+                    <ul>
+                        <li><strong>Email:</strong> <a href="mailto:ricardoavillarroelgonzalez@gmail.com">ricardoavillarroelgonzalez@gmail.com</a></li>
+                        <li><strong>Sitio web:</strong> <a href="https://www.bigstudio.cl/" target="_blank">https://www.bigstudio.cl/</a></li>
+                        <li><strong>Soporte:</strong> <a href="mailto:ricardoavillarroelgonzalez@gmail.com">ricardoavillarroelgonzalez@gmail.com</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="policy-section">
+                <h2 class="section-title">12. DESINSTALACIÓN</h2>
+                <div class="section-content">
+                    <p><strong>Al desinstalar la app:</strong></p>
+                    <ul>
+                        <li>Se revocan todos los permisos de acceso</li>
+                        <li>Los webhooks se eliminan automáticamente</li>
+                        <li>Puedes solicitar eliminación completa de datos</li>
+                        <li>Documentos tributarios se conservan según ley chilena</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Big Studio. Todos los derechos reservados.</p>
+            <p><a href="https://www.bigstudio.cl/" target="_blank">www.bigstudio.cl</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
